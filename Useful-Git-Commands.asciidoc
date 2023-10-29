@@ -1,0 +1,6 @@
+# Useful Git Commands
+
+```
+git branch --merged | egrep -v "(^\*|master|dev|development)" | xargs git branch -d
+git remote prune origin
+```
